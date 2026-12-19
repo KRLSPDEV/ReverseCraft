@@ -4,11 +4,22 @@
   "version": "${version}",
   "name": "ReverseCraft",
   "description": "Speak or type Minecraft block and item names backwards!",
-  "authors": ["KRLSPDEV"],
-  "contact": { "sources": "https://github.com/KRLSPDEV/ReverseCraft" },
+  "authors": [
+    "KRLSPDEV"
+  ],
+  "contact": {
+    "sources": "https://github.com/KRLSPDEV/ReverseCraft"
+  },
   "license": "MIT",
   "environment": "*",
-  "entrypoints": { "main": ["dev.krlsp.reversecraft.ReverseCraft"] },
+  "entrypoints": {
+    "main": [
+      "dev.krlsp.reversecraft.ReverseCraft"
+    ],
+    "client": [
+      "dev.krlsp.reversecraft.client.ReverseCraftClient"
+    ]
+  },
   "depends": {
     "fabricloader": ">=0.18.1",
     "minecraft": "~1.21.11",
