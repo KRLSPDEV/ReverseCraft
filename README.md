@@ -18,7 +18,10 @@ ReverseCraft is a Fabric mod for Minecraft Java 1.21.11. This first playable fou
 3. Launch Minecraft 1.21.11 and press **R** to open the first challenge GUI.
 4. Type the displayed block/item name backwards and press **SUBMIT ANSWER**.
 5. Use **NEXT WORD** for another challenge. The initial GUI score is session-local.
-6. The server command challenge is also available with `/reversecraft` and `/reversecraft answer <word backwards>`.
+6. Locked starter blocks include diamond, emerald, gold, iron, lapis, redstone, amethyst, netherite blocks and ancient debris. Try breaking or interacting with one to start its unlock challenge.
+7. For this prototype, type the reversed name with `/reversecraft answer <backwards name>`. Unlocked blocks are saved on your player using entity tags.
+
+**Voice recognition is not implemented yet**; typed answers are the temporary unlock method. Block placement restrictions and persistent world-wide unlock profiles are also still on the roadmap.
 
 Example: for `Grass Block`, submit `kcolB ssarG`.
 
