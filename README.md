@@ -15,9 +15,10 @@ ReverseCraft is a Fabric mod for Minecraft Java 1.21.11. This first playable fou
 
 1. Install Fabric Loader and Fabric API.
 2. Put the built `reversecraft-1.0.0.jar` in your `mods` folder.
-3. Join a singleplayer world (LAN works too) or a multiplayer server with the mod installed.
-4. Run `/reversecraft` to receive a word.
-5. Run `/reversecraft answer <word backwards>` to submit it.
+3. Launch Minecraft 1.21.11 and press **R** to open the first challenge GUI.
+4. Type the displayed block/item name backwards and press **SUBMIT ANSWER**.
+5. Use **NEXT WORD** for another challenge. The initial GUI score is session-local.
+6. The server command challenge is also available with `/reversecraft` and `/reversecraft answer <word backwards>`.
 
 Example: for `Grass Block`, submit `kcolB ssarG`.
 
