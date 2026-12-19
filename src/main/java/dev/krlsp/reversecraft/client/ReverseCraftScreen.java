@@ -89,17 +89,31 @@ public final class ReverseCraftScreen extends Screen {
         int left = (this.width - panelWidth) / 2;
         int top = Math.max(24, (this.height - 270) / 2);
 
-        graphics.fill(left - 3, top - 3, left + panelWidth + 3, top + 250, 0xFF050914);
+        graphics.fill(left - 6, top - 6, left + panelWidth + 6, top + 254, 0xDD02050D);
+        graphics.fill(left - 3, top - 3, left + panelWidth + 3, top + 251, 0xFF273654);
         graphics.fill(left - 1, top - 1, left + panelWidth + 1, top + 248, 0xFF53658D);
-        graphics.fill(left, top, left + panelWidth, top + 242, 0xFF171F35);
+        graphics.fill(left, top, left + panelWidth, top + 242, 0xFF151F35);
+        graphics.fill(left, top + 4, left + panelWidth, top + 5, 0xFF596B91);
         graphics.fill(left, top, left + panelWidth, top + 4, 0xFFFFC34D);
         graphics.fill(left + 12, top + 54, left + panelWidth - 12, top + 112, 0xFF090F1D);
         graphics.fill(left + 12, top + 117, left + panelWidth - 12, top + 135, 0xFF10182A);
 
-        graphics.drawCenteredString(font, Component.literal("REVERSECRAFT"), this.width / 2, top + 15, 0xFFFFC34D);
-        graphics.drawCenteredString(font, Component.literal("THE BLOCK & ITEM WORD CHALLENGE"), this.width / 2, top + 34, 0xFFB9C8E8);
-        graphics.drawCenteredString(font, Component.literal("ROUND " + (attempts + 1) + "  •  REVERSE THIS WORD"), this.width / 2, top + 66, 0xFF9EABC7);
+        graphics.fill(left + 14, top + 12, left + 50, top + 48, 0xFF202D49);
+        graphics.fill(left + 17, top + 16, left + 47, top + 24, 0xFF438D36);
+        graphics.fill(left + 17, top + 23, left + 47, top + 43, 0xFF805333);
+        graphics.fill(left + 21, top + 17, left + 28, top + 21, 0xFF8BCB55);
+        graphics.drawString(font, Component.literal("REVERSECRAFT"), left + 58, top + 14, 0xFFFFC34D, false);
+        graphics.drawString(font, Component.literal("THE BLOCK & ITEM WORD CHALLENGE"), left + 58, top + 29, 0xFFB9C8E8, false);
+        graphics.fill(left + 12, top + 54, left + panelWidth - 12, top + 112, 0xFF090F1D);
+        graphics.fill(left + 12, top + 54, left + panelWidth - 12, top + 55, 0xFF52658D);
+        graphics.drawCenteredString(font, Component.literal("CHALLENGE " + String.format("%02d", attempts + 1) + "  •  REVERSE THIS WORD"), this.width / 2, top + 66, 0xFF9EABC7);
         graphics.drawCenteredString(font, Component.literal(currentWord), this.width / 2, top + 86, 0xFFFFFFFF);
+        graphics.drawCenteredString(font, Component.literal("Reverse every letter, including spaces."), this.width / 2, top + 101, 0xFF8C9AB5);
+
+        int accuracy = attempts == 0 ? 0 : correct * 100 / attempts;
+        graphics.fill(left + 12, top + 117, left + panelWidth - 12, top + 123, 0xFF080E1A);
+        graphics.fill(left + 12, top + 117, left + 12 + (panelWidth - 24) * accuracy / 100, top + 123, 0xFF5ACB8B);
+        graphics.drawCenteredString(font, Component.literal("SCORE " + correct + "/" + attempts + "    ACCURACY " + accuracy + "%    STREAK " + streak), this.width / 2, top + 132, 0xFFFFD36A);
 
         super.render(graphics, mouseX, mouseY, partialTick);
 
